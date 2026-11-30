@@ -17,3 +17,4 @@ Create and activate .venv, then install requirements.txt.
 ## Progress
 Practicals 01-05: work produced locally, if completed.
 Practical 06: Git version control.
+Practical 06: Git repository initialized and commits verified.
