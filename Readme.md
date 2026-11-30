@@ -1,5 +1,5 @@
 # Beijing PM2.5 One-Hour-Ahead Forecasting
-MSc AI/ML Semester III MLOps laboratory project.
+MSc Data Science AI/ML Semester III MLOps laboratory project.
 ## Objective
 Predict PM2.5 concentration one hour ahead using past
 and currently available air-quality observations.
@@ -17,4 +17,6 @@ Create and activate .venv, then install requirements.txt.
 ## Progress
 Practicals 01-05: work produced locally, if completed.
 Practical 06: Git version control.
-Practical 06: Git repository initialized and commits verified.
+## Reproducibility
+Git records code and documentation history.
+DVC will later track datasets and model artifacts.
